@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.tiqriwisja.repo1234.twa",
+        "sha256_cert_fingerprints": ["BA:A5:26:40:90:0A:05:23:C6:2B:27:1E:98:9A:16:57:02:6F:53:A5:FA:1D:35:ED:37:08:D0:9A:A0:68:05:FB"]
+      }
+    }]
